@@ -1,0 +1,53 @@
+name: Publish encrypted Sphera pack
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: sphera-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout private source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: source
+          persist-credentials: false
+      - name: Checkout encrypted destination
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: SkylerKnox7180/sphera3mods
+          path: encrypted
+          ref: main
+          ssh-key: ${{ secrets.SPHERA_DEPLOY_KEY }}
+      - name: Encrypt and verify
+        working-directory: source
+        env:
+          SPHERA_SIGNING_KEY: ${{ secrets.SPHERA_SIGNING_KEY }}
+          SPHERA_PUBLISH_KEY: ${{ secrets.SPHERA_PUBLISH_KEY }}
+        run: node .github/publisher/build.cjs ../encrypted
+      - name: Publish only the current main revision
+        working-directory: encrypted
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [ "$latest" != "$GITHUB_SHA" ]; then
+            echo "Skipped superseded revision"
+            exit 0
+          fi
+          git add -A -- index.json objects/
+          if git ls-files | grep -Ev '^(index\.json|objects/[0-9a-f]{64}\.bin)$'; then
+            echo "Unexpected files in destination"
+            exit 1
+          fi
+          git -c user.name="Sphera Publisher" -c user.email="sphera@users.noreply.github.com" commit -m "Update encrypted pack"
+          git push origin HEAD:main
+
