@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "kind": "launcher",
+  "sequence": 1,
+  "version": "0.6.7",
+  "files": [
+    {
+      "id": "launcher",
+      "name": "Sphera.exe",
+      "size": 5183488,
+      "sha256": "3af6ca19cc4e615f2e3c3a93d9398769df66346caef1b2785bf449b0533be857",
+      "url": "https://raw.githubusercontent.com/SkylerKnox7180/modsLauncher/main/updates/v1/Sphera.exe"
+    }
+  ]
+}

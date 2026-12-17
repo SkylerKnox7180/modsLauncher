@@ -1,0 +1,28 @@
+{
+  "minecraft": "26.3",
+  "partial": true,
+  "managedIds": [
+    "qackengine",
+    "spheraskins"
+  ],
+  "mods": [
+    {
+      "id": "qackengine",
+      "file": "qackengine-1.8-26.3-neoforge-story.73-island-need.jar",
+      "title": "qackEngine Story 73",
+      "digest": "efd6e3afccb561f9741cab5b87350e82706904c263175f5d75b3d34bedd8196f",
+      "required": true,
+      "recommended": true,
+      "requires": []
+    },
+    {
+      "id": "spheraskins",
+      "file": "SpheraSkins-sync-fix-need.jar",
+      "title": "SpheraSkins · синхронизация",
+      "digest": "6bc0cc66d463d65676d8206e30354077c62c92563dcabd67811e953fc76c1150",
+      "required": true,
+      "recommended": true,
+      "requires": []
+    }
+  ]
+}

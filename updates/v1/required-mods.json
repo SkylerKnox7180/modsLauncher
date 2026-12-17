@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "kind": "required-mods",
+  "sequence": 1,
+  "version": "0.6.7",
+  "files": [
+    {
+      "id": "qackengine",
+      "name": "qackengine-1.8-26.3-neoforge-story.73-island-need.jar",
+      "size": 74232626,
+      "sha256": "efd6e3afccb561f9741cab5b87350e82706904c263175f5d75b3d34bedd8196f",
+      "url": "https://raw.githubusercontent.com/SkylerKnox7180/modsLauncher/main/updates/v1/qackengine-1.8-26.3-neoforge-story.73-island-need.jar"
+    },
+    {
+      "id": "spheraskins",
+      "name": "SpheraSkins-sync-fix-need.jar",
+      "size": 83927,
+      "sha256": "6bc0cc66d463d65676d8206e30354077c62c92563dcabd67811e953fc76c1150",
+      "url": "https://raw.githubusercontent.com/SkylerKnox7180/modsLauncher/main/updates/v1/SpheraSkins-sync-fix-need.jar"
+    }
+  ]
+}
