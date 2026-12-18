@@ -7,6 +7,1170 @@
   ],
   "mods": [
     {
+      "id": "emi",
+      "file": "EMI-2.0.2+26.3+neoforge.jar",
+      "title": "EMI",
+      "required": false,
+      "recommended": false,
+      "digest": "5fbf1a15b818bbb219d6e8d7eb291b5997c4303788713a89b417c81f320dbe20",
+      "requires": [],
+      "description": "Просмотр предметов, рецептов и способов их получения.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "armor_3d",
+      "file": "3d-armor-0.9.4.2-mod.jar",
+      "title": "3D Armor",
+      "required": false,
+      "recommended": false,
+      "digest": "c2f2cf8fd2d7a276e63af47fc178faf44c7966a567342863fb94b9e1e45edfd4",
+      "requires": [],
+      "description": "Объёмные модели надетой брони.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "hands_3d",
+      "file": "3d-hands-1.0.1-mod.jar",
+      "title": "3D Hands",
+      "required": false,
+      "recommended": false,
+      "digest": "b3b9f7d53bbf46e767e83a388c0e02442a4511745b1d8ab412e822319b1d0b02",
+      "requires": [],
+      "description": "Объёмные кисти рук персонажа.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "adaptive_tooltips",
+      "file": "AdaptiveTooltips-1.4.2+26.3-universal-var1-1.jar",
+      "title": "Adaptive Tooltips",
+      "required": false,
+      "recommended": false,
+      "digest": "84c29774a5936f0e4e991187d6d712f496a8e919802380cfe0101ab8ca380631",
+      "requires": [
+        "yet_another_config_lib_v3"
+      ],
+      "description": "Подгоняет размер подсказок под экран.",
+      "group": "g1",
+      "option": "g1v1"
+    },
+    {
+      "id": "architectury",
+      "file": "architectury-neoforge-22.1.7.jar",
+      "title": "Architectury",
+      "required": false,
+      "recommended": false,
+      "digest": "bcb6ca02846d1c2a2cac82a5d8a946cc95a1184020d9ffdbee89e15eaaf0409f",
+      "requires": [],
+      "description": "Библиотека для Effectual, Item Zoomer, TLib.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "baguettelib",
+      "file": "baguettelib-26.3-NeoForge-2.0.8.jar",
+      "title": "BaguetteLib",
+      "required": false,
+      "recommended": false,
+      "digest": "9a71e5e9537dd5126ce782103595e58923cf50c807b5c82b90e65211085f3f47",
+      "requires": [],
+      "description": "Библиотека для Particular Reforged.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "bendable_cuboids",
+      "file": "BendableCuboidsMerged-2.2.0+mc.26.x-need.jar",
+      "title": "Bendable Cuboids Library",
+      "required": true,
+      "recommended": false,
+      "digest": "e462b0ce711169c20da570e2d5ade5e789933c6649e7e60dcbda21632d2052a8",
+      "requires": [],
+      "description": "Сгибание рук и ног при эмоциях и анимациях персонажа.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "better_smithing_table",
+      "file": "better_smithing_table-neoforge-2.2.1+26.3.jar",
+      "title": "Better Smithing Table",
+      "required": false,
+      "recommended": false,
+      "digest": "a3c6d19a6408a232bebed952359c5b0bae2a6b5c1877ef6b6fa718d0829fc539",
+      "requires": [],
+      "description": "Улучшает интерфейс кузнечного стола.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "blur",
+      "file": "blur-neoforge-6.3.1+26.3.jar",
+      "title": "Blur+",
+      "required": false,
+      "recommended": false,
+      "digest": "ae74ed22660d41517b01ea6745b900607a8cf1c8c5c82499a7679b973eff1b49",
+      "requires": [],
+      "description": "Размывает фон за открытыми меню.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "buildprint",
+      "file": "buildprint-neoforge-0.3.0+26.3-need.jar",
+      "title": "BuildPrint",
+      "required": true,
+      "recommended": false,
+      "digest": "1a85b0ba4e9ebdec1b83541464a3d8cea8575e24f0369ea8099d0c612d34b61f",
+      "requires": [],
+      "description": "Схемы построек, послойный просмотр и помощь при строительстве.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "cameraoverhaul",
+      "file": "CameraOverhaul-v2.1.2-neoforge+mc[26.3-plus].jar",
+      "title": "CameraOverhaul",
+      "required": false,
+      "recommended": false,
+      "digest": "a63203b4fcc3c63f8fd58178bd6718de20d936266e8a598620b728421541544a",
+      "requires": [],
+      "description": "Плавные движения и наклоны камеры.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "chat_heads",
+      "file": "chat_heads-1.3.3-neoforge-26.3.jar",
+      "title": "Chat Heads",
+      "required": false,
+      "recommended": false,
+      "digest": "46dc8878de90fc230f0c20cefa71482a82e58f067666b0c5f388a5e1350eeaf5",
+      "requires": [],
+      "description": "Головы игроков рядом с сообщениями обычного чата.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "chatanimation",
+      "file": "chatanimation-neoforge-1.3.6+mc26.3.jar",
+      "title": "ChatAnimation",
+      "required": false,
+      "recommended": false,
+      "digest": "806605380c4c0ca880c8af0e8f0c6498c68c23ada5dbadf008d22f3769aca08c",
+      "requires": [],
+      "description": "Плавное появление сообщений в обычном чате.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "cloth_config",
+      "file": "cloth-config-neoforge-26.3.172.jar",
+      "title": "Cloth Config v26.3 API",
+      "required": false,
+      "recommended": false,
+      "digest": "fe2b7b9d2ba13657f324cff564397f10c06c8c78303d7cd7f082e8cd58334cc9",
+      "requires": [],
+      "description": "Библиотека для модов, использующих Cloth Config v26.3 API.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "cobweb",
+      "file": "cobweb-neoforge-26.3-2.2.0.jar",
+      "title": "Cobweb",
+      "required": false,
+      "recommended": false,
+      "digest": "2aadab9c02fb56601d14bf2e492b62a8ba36b940d671661566d3a3e6d3a04178",
+      "requires": [],
+      "description": "Библиотека для Pyrotechnic Elytra.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "continuity",
+      "file": "ContinuityNeoForge-3.0.15+26.3-need.jar",
+      "title": "Continuity: NeoForged",
+      "required": true,
+      "recommended": false,
+      "digest": "1681b633706183e8edbb1e30f34c9ac2178efd7d06c2e84845e0568adb2a0985",
+      "requires": [],
+      "description": "Поддержка соединённых текстур ресурспаков.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "controlling",
+      "file": "Controlling-neoforge-26.3-26.3.4-mb.jar",
+      "title": "Controlling",
+      "required": false,
+      "recommended": true,
+      "digest": "cfe916fb50c29749b8aa354f104689080a204a154743d701c8d65568af4368b5",
+      "requires": [
+        "searchables"
+      ],
+      "description": "Поиск назначений клавиш и конфликтов управления.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "creativecore",
+      "file": "CreativeCore_NEOFORGE_v2.14.25_mc26.3.jar",
+      "title": "CreativeCore",
+      "required": false,
+      "recommended": false,
+      "digest": "4883dd58b7cee442d305ef1cd532c8b8fb80b5761dd0a3b472b2820820e7e900",
+      "requires": [],
+      "description": "Библиотека для модов CreativeMD.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "effectual",
+      "file": "effectual-neoforge-1.4.2-26.3.jar",
+      "title": "Effectual",
+      "required": false,
+      "recommended": false,
+      "digest": "6ddb9dfe0df0446b4a6479d1454067b2a9729df715986a6ad74ef8afc0b95884",
+      "requires": [
+        "architectury",
+        "chat_extension",
+        "tlib"
+      ],
+      "description": "Декоративные частицы и атмосферные эффекты.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "elytra_physics",
+      "file": "elytra_physics-neoforge-2.6.3_mc26.3.jar",
+      "title": "Elytra physics",
+      "required": false,
+      "recommended": false,
+      "digest": "3c1ecec1689f1dfe748a0efaa4bb1ac1d9f083a63042cafb18f985eecae06921",
+      "requires": [],
+      "description": "Плавное движение надетых элитр.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "elytrabonk",
+      "file": "elytra-bonk-neoforge-1.0.1+26.1.jar",
+      "title": "Elytra Bonk",
+      "required": false,
+      "recommended": false,
+      "digest": "0d20bebd6ef823d2acc5ae0e776984e8954a75497cccdadeb6c20a24fbf9c066",
+      "requires": [],
+      "description": "Звук столкновения при ударе на элитрах.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "mr_elytra_lunge",
+      "file": "elytra-lunge-1.2.0.jar",
+      "title": "Elytra Lunge",
+      "required": false,
+      "recommended": false,
+      "digest": "81cd45b6355ba0861b86661648801b81dcf213db7f25c4648bca04e0b12ae723",
+      "requires": [],
+      "description": "Разрешает зачарование «Рывок» во время полёта на элитрах. Меняет механику игры; требуется согласование с сервером.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "emotecraft_borrow_their_emote",
+      "file": "emotecraft-borrow-their-emote-1.0.2.1+26.3+neoforge.jar",
+      "title": "Emotecraft: Borrow Their Emote (EBTE)",
+      "required": false,
+      "recommended": false,
+      "digest": "44b5ae6b415b29e952aa6582cc9ea18b313c9291ac5b53f461e6392526b8b2a9",
+      "requires": [
+        "emotecraft",
+        "mossylib"
+      ],
+      "description": "Позволяет повторить эмоцию другого игрока.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "emotecraft",
+      "file": "emotecraft-for-MC26.1-26.4-3.6.0-b.build.182-need.jar",
+      "title": "Emotecraft",
+      "required": true,
+      "recommended": false,
+      "digest": "32903265d8f91d5c21cf1b53a2a4c6472fbc869f142f70a579f386019e055773",
+      "requires": [
+        "player_animation_library"
+      ],
+      "description": "Эмоции персонажа и передача анимаций другим игрокам.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "enhancedtooltips",
+      "file": "EnhancedTooltips-1.11.0+neoforge.26.3-var1-2.jar",
+      "title": "EnhancedTooltips",
+      "required": false,
+      "recommended": false,
+      "digest": "d4f16015823303958626871d70c35d1b626e41f146f7654a1f97453e7c120d30",
+      "requires": [
+        "yet_another_config_lib_v3"
+      ],
+      "description": "Дополнительная информация в подсказках предметов.",
+      "group": "g1",
+      "option": "g1v2"
+    },
+    {
+      "id": "entity_model_features",
+      "file": "entity_model_features-3.3.16-26.3-neoforge-need.jar",
+      "title": "Entity Model Features",
+      "required": true,
+      "recommended": false,
+      "digest": "9db6f2bcd7d9c5d675168d762890a5ffa865ae348eda0d64acf597312c3c9f40",
+      "requires": [
+        "entity_texture_features"
+      ],
+      "description": "Поддержка моделей сущностей из ресурспаков, включая Fresh Moves.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "entity_sound_features",
+      "file": "entity_sound_features-0.8.2-26.1-neoforge.jar",
+      "title": "Entity Sound Features",
+      "required": false,
+      "recommended": false,
+      "digest": "7d5288da8bc4eb937138964805cf058e2783629ec4c9636a128af63c64e1009b",
+      "requires": [],
+      "description": "Поддержка замены звуков сущностей через ресурспаки.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "entity_texture_features",
+      "file": "entity_texture_features-7.2.9-26.3-neoforge-need.jar",
+      "title": "Entity Texture Features",
+      "required": true,
+      "recommended": false,
+      "digest": "51966230986b058687edcfeec1acca0dfbdb0753e25902d49e502d6cad0e8838",
+      "requires": [],
+      "description": "Поддержка дополнительных и случайных текстур сущностей.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "entityculling",
+      "file": "entityculling-neoforge-1.12.3-mc26.3-mb.jar",
+      "title": "EntityCulling",
+      "required": false,
+      "recommended": true,
+      "digest": "7c9b8c30f983d5a13e91cfcf3d3f157fc566668b1176562074f4d4a9e51e72ee",
+      "requires": [],
+      "description": "Не рисует скрытые за препятствиями сущности для повышения FPS.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "entity_player_compat",
+      "file": "EPC-2.2.3-26.3-neoforge-need.jar",
+      "title": "Entity Player Compat",
+      "required": true,
+      "recommended": false,
+      "digest": "a9bb548bbf304436b2a8aaad571df560f6536ca3fb1757d41d20b357537162b3",
+      "requires": [
+        "player_animation_library",
+        "entity_model_features"
+      ],
+      "description": "Совместимость моделей EMF с Player Animation Library и эмоциями.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "fallingleaves",
+      "file": "fallingleaves-26.3-3.1.1-beta.jar",
+      "title": "FallingLeaves",
+      "required": false,
+      "recommended": false,
+      "digest": "fb9984b21a477a91f808460b651247a8741ca6637b92c96cda205cfa56842c77",
+      "requires": [],
+      "description": "Падающие листья у деревьев.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "fancymenu",
+      "file": "fancymenu_neoforge_3.11.2_MC_26.3.jar",
+      "title": "FancyMenu",
+      "required": false,
+      "recommended": false,
+      "digest": "092d07e98d7860719e644865a2495097909981349f7f96e577c05ec143a94bc6",
+      "requires": [
+        "konkrete",
+        "melody"
+      ],
+      "description": "Настраиваемое оформление игровых меню.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "ferritecore",
+      "file": "ferritecore-9.0.0-neoforge-mb.jar",
+      "title": "Ferrite Core",
+      "required": false,
+      "recommended": true,
+      "digest": "a3292dadb1caf7ad220d3a4b68abff2ad58592ddd372160f9cf66c57d159b539",
+      "requires": [],
+      "description": "Снижает расход оперативной памяти.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "freecam",
+      "file": "freecam-neoforge-1.6.1+mc26.3.jar",
+      "title": "Freecam",
+      "required": false,
+      "recommended": false,
+      "digest": "422cc8d59dc3ecdaeaac0a268f91068e321a1d9e8cb98802c46cefd891c56f2a",
+      "requires": [],
+      "description": "Свободная камера для обзора и строительства, если разрешена сервером.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "fzzy_config",
+      "file": "fzzy_config-0.7.7+fix3+26.3+neoforge.jar",
+      "title": "Fzzy Config",
+      "required": false,
+      "recommended": false,
+      "digest": "f0d86811e10a46bb5603e8756b1bb6c5f5e246e4fdc08f6dff9e1f696cb9c7e2",
+      "requires": [],
+      "description": "Библиотека для Subtle Effects.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "grassiergrass",
+      "file": "grassiergrass-neoforge-1.4.5+mc26.3.jar",
+      "title": "Grassier Grass",
+      "required": false,
+      "recommended": false,
+      "digest": "ea1b69817c7aba0522e1b91006f26ac2d22d7839b669af4eaaecd39fe2dc1c20",
+      "requires": [],
+      "description": "Более густая и подвижная трава.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "handful",
+      "file": "handful-26.3+1.1.0-neoforge.jar",
+      "title": "Handful",
+      "required": false,
+      "recommended": false,
+      "digest": "b459a35dc10cc15e68f3e993d9166b8e785808ca57f78867facccc94fbad3400",
+      "requires": [],
+      "description": "Показывает количество предметов в руке объёмной стопкой.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "iceberg",
+      "file": "Iceberg-26.3-neoforge-1.4.3.2.jar",
+      "title": "Iceberg",
+      "required": false,
+      "recommended": false,
+      "digest": "dc5ffd20a2dc1f582c21ecd48f117a68677dbcb7afb554bbcfbd1c1916d6a98c",
+      "requires": [],
+      "description": "Библиотека для Legendary Tooltips.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "immediatelyfast",
+      "file": "ImmediatelyFast-NeoForge-1.17.2+26.3-need.jar",
+      "title": "ImmediatelyFast",
+      "required": true,
+      "recommended": false,
+      "digest": "0b205bbc103206e1beae38d289b599ca061c3e0236c99715f1f51d467e5360a1",
+      "requires": [],
+      "description": "Оптимизирует отрисовку интерфейса и других элементов.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "immersiveui",
+      "file": "immersiveui-neoforge-26.3-0.3.6+26.3.jar",
+      "title": "ImmersiveUI",
+      "required": false,
+      "recommended": false,
+      "digest": "539a0f7105975e45f5552586215bee7a462838843e0133385aa4d26631d0056a",
+      "requires": [
+        "shatterlib"
+      ],
+      "description": "Анимации и эффекты интерфейса.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "inventory_particles",
+      "file": "InventoryParticles-5.0.0+26.3+neoforge.jar",
+      "title": "Inventory Particles",
+      "required": false,
+      "recommended": false,
+      "digest": "610a7d261743cec9a59de64e99f9942208ef3da414a90256b04497dabeaca08c",
+      "requires": [
+        "mossylib"
+      ],
+      "description": "Частицы у предметов в инвентаре.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "inventoryprofilesnext",
+      "file": "InventoryProfilesNext-neoforge-26.3-2.3.9-mb.jar",
+      "title": "Inventory Profiles Next",
+      "required": false,
+      "recommended": true,
+      "digest": "32bf42097cf1981572f904b067b9008b4112524080da244a23ceef306d7133fb",
+      "requires": [
+        "libipn"
+      ],
+      "description": "Сортировка инвентаря, профили и удобное перемещение предметов.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "ismah",
+      "file": "ismah-6.1.1-neoforge+26.3.jar",
+      "title": "I See My Armored Hand",
+      "required": false,
+      "recommended": false,
+      "digest": "33d418472dd469e7871b72949af30eef5145d32842bd26476cfdad70a313ab82",
+      "requires": [],
+      "description": "Показывает броню на руке от первого лица.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "item_particles",
+      "file": "ItemParticles-3.0.0+26.3+neoforge.jar",
+      "title": "Item Particles",
+      "required": false,
+      "recommended": false,
+      "digest": "41de7a22259d05c1c643a4088aebbb1bbcf066e5ed8ad53916a19749997ad865",
+      "requires": [
+        "mossylib"
+      ],
+      "description": "Частицы у предметов в мире, руках и рамках.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "itemzoomer",
+      "file": "itemzoomer-neoforge-2.4.0-26.3.jar",
+      "title": "Item Zoomer",
+      "required": false,
+      "recommended": false,
+      "digest": "4eb02109852f76d7f69a3f44e020695858388e09bfd1ea80ee3202f92e74038d",
+      "requires": [
+        "architectury",
+        "chat_extension"
+      ],
+      "description": "Увеличение предмета под курсором в инвентаре.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "jacaranda",
+      "file": "jacaranda-1.2.0-neoforge-26.3.jar",
+      "title": "Jacaranda",
+      "required": false,
+      "recommended": false,
+      "digest": "af733a3c980de3d79272e78ec3b630984adc3264ae93eaedddba11b620487f12",
+      "requires": [],
+      "description": "Свечение, контуры и декоративные эффекты предметов.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "ji_afk_cinematic",
+      "file": "ji-afk-cinematic-neoforge-26.3-2.4.0-beta.1.1.jar",
+      "title": "Ji AFK Cinematic",
+      "required": false,
+      "recommended": false,
+      "digest": "d64c5854bec8c110e5bb174ca9237ea2f62a601ad49d41f7b8f522cf9fda785c",
+      "requires": [],
+      "description": "Кинематографическая камера во время бездействия.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "justzoom",
+      "file": "justzoom_neoforge_3.1.0_MC_26.3.jar",
+      "title": "Just Zoom",
+      "required": false,
+      "recommended": false,
+      "digest": "221eae5dc33a61f01a7620c670d06f02f449749516bde82f402ad54cd1b8bd6c",
+      "requires": [
+        "konkrete"
+      ],
+      "description": "Приближение камеры и улучшение подзорной трубы.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "konkrete",
+      "file": "konkrete_neoforge_1.11.1_MC_26.3.jar",
+      "title": "Konkrete",
+      "required": false,
+      "recommended": false,
+      "digest": "c7abc60f164787dad627047cd1e6448a04f461c5956693106c501182b080c52d",
+      "requires": [],
+      "description": "Библиотека для FancyMenu, Just Zoom.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "klf",
+      "file": "KotlinLangForge-2.20.2-k2.5.0-3.1+neoforge.jar",
+      "title": "KotlinLangForge",
+      "required": false,
+      "recommended": false,
+      "digest": "337bca96726dbce55b7386d5f69ade98844cd7029dc32e1000cbf22eeab38cce",
+      "requires": [],
+      "description": "Библиотека для модов на Kotlin.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "legendarytooltips",
+      "file": "LegendaryTooltips-26.3-neoforge-1.6.3-var1-3.jar",
+      "title": "Legendary Tooltips",
+      "required": false,
+      "recommended": false,
+      "digest": "2065b9a81c2a73b24829cedb9aab3887a0de7c271b133de857b3c0fe77f2ec2b",
+      "requires": [
+        "iceberg",
+        "prism"
+      ],
+      "description": "Декоративные рамки подсказок редких предметов.",
+      "group": "g1",
+      "option": "g1v3"
+    },
+    {
+      "id": "libipn",
+      "file": "libIPN-neoforge-26.3-6.10.0-mb.jar",
+      "title": "libIPN",
+      "required": false,
+      "recommended": true,
+      "digest": "08c9769d5b3f73562cc49c2506a55ccc89c08488476846424e9692741b23d286",
+      "requires": [],
+      "description": "Библиотека для Inventory Profiles Next.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "lumen_tooltips",
+      "file": "lumen-tooltips-neoforge-26.3-b9-var1-4.jar",
+      "title": "Lumen Tooltips",
+      "required": false,
+      "recommended": false,
+      "digest": "6f67193d9af9fcd1e357d0438b99ecabfb1425a20ece4825b39e1ca240227df3",
+      "requires": [],
+      "description": "Расширенные настраиваемые подсказки предметов.",
+      "group": "g1",
+      "option": "g1v4"
+    },
+    {
+      "id": "melody",
+      "file": "melody_neoforge_1.0.17_MC_26.3.jar",
+      "title": "Melody",
+      "required": false,
+      "recommended": false,
+      "digest": "04620680f0cec930b361b5ac5bd0de6018bba0845171630785f70c7241407121",
+      "requires": [],
+      "description": "Библиотека для FancyMenu.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "mossylib",
+      "file": "MossyLib-2.1.0+26.3+neoforge.jar",
+      "title": "MossyLib",
+      "required": false,
+      "recommended": false,
+      "digest": "4a0df8aff6ba2e0899d91a666cc503fbbf2d12f982dbdd9f574772088a662b0e",
+      "requires": [],
+      "description": "Библиотека для Emotecraft: Borrow Their Emote (EBTE), Inventory Particles, Item Particles.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "mousetweaks",
+      "file": "MouseTweaks-neoforge-mc26.3-2.31-mb.jar",
+      "title": "Mouse Tweaks",
+      "required": false,
+      "recommended": true,
+      "digest": "e9ec08badec2e36f875a6b001b456284a40e337f6f224e85c7373770bce8103f",
+      "requires": [],
+      "description": "Удобное перемещение предметов мышью в инвентаре.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "mru",
+      "file": "mru-1.0.45+26.3-neoforge.jar",
+      "title": "MRU",
+      "required": false,
+      "recommended": false,
+      "digest": "7d594752f246654060d48a3155d778948ed8d1d64e48936f71d92a491bc50a1e",
+      "requires": [],
+      "description": "Библиотека для Sounds.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "my_totem_doll",
+      "file": "MyTotemDoll-2.7.1+26.3+neoforge.jar",
+      "title": "My Totem Doll",
+      "required": false,
+      "recommended": false,
+      "digest": "267d36539a64064f1be762656e62b92b99d833d1807ddbbdc8bf92468427cbff",
+      "requires": [],
+      "description": "Тотемы с обликом игроков по имени.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "omniwheel",
+      "file": "omniwheel-2.1.0-neoforge-mc26.3-need.jar",
+      "title": "OmniWheel",
+      "required": true,
+      "recommended": false,
+      "digest": "f2e160459bd0ba232284a8d9b5b49335d452fb534f2c849d0328f9311c2c497d",
+      "requires": [],
+      "description": "Радиальное меню быстрых действий и функций модов.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "particle_effects",
+      "file": "ParticleEffects-1.7.0+26.3+neoforge.jar",
+      "title": "Particle Effects",
+      "required": false,
+      "recommended": false,
+      "digest": "5179f4fa4b2127127f14e0965f0845a56cea96f64e75e154d8ab4ca531549be6",
+      "requires": [],
+      "description": "Разнообразные частицы эффектов зелий.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "particular",
+      "file": "particular-26.3-NeoForge-1.6.2.jar",
+      "title": "Particular Reforged",
+      "required": false,
+      "recommended": false,
+      "digest": "f4d5a1ccbc7ae23ce37e1b8fe54fce3652ac17a6ad794b15efe198102c9f6912",
+      "requires": [
+        "baguettelib"
+      ],
+      "description": "Дополнительные частицы и эффекты окружения.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "patpat",
+      "file": "PatPat-1.3.2+26.3+neoforge.jar",
+      "title": "PatPat",
+      "required": false,
+      "recommended": false,
+      "digest": "d72510a779910e86dace3f66982d20b1a68ef2b8c9997109fcfb5023ecbae834",
+      "requires": [],
+      "description": "Позволяет гладить игроков и существ.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "pixelshot",
+      "file": "pixelshot-v26.3.0-mc26.3.x+NeoForge.jar",
+      "title": "Pixelshot",
+      "required": false,
+      "recommended": false,
+      "digest": "ea4bc19cf402af54107dcf876a4a0a3c05fafd425b3a48b963ec734242c88276",
+      "requires": [],
+      "description": "Снимки высокого разрешения и ортографическая камера.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "player_animation_library",
+      "file": "PlayerAnimationLibMerged-1.3.1+mc.26.x-need.jar",
+      "title": "Player Animation Library",
+      "required": true,
+      "recommended": false,
+      "digest": "22cdff52da8655583c4e1b01cc645c7a5945b54c45f2d60c91b490ce509c9c0d",
+      "requires": [],
+      "description": "Библиотека для Emotecraft, Bendable Cuboids и анимаций игрока.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "prism",
+      "file": "Prism-26.3-neoforge-1.1.3.jar",
+      "title": "Prism",
+      "required": false,
+      "recommended": false,
+      "digest": "adab5bbda1147163c09b66732f3575bff0a943ee4e1e74655c2fdc7d69c614a6",
+      "requires": [],
+      "description": "Библиотека для Legendary Tooltips.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "punchy",
+      "file": "punchy-3.2c-neoforge-26.3.jar",
+      "title": "Punchy",
+      "required": false,
+      "recommended": false,
+      "digest": "408b154335734e4dfc08b8a64d1c8166a564e17db24c9cd2ee806bd651da23d1",
+      "requires": [],
+      "description": "Анимации действий от первого лица.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "punchy_moves",
+      "file": "punchy-moves-1.1-neoforge-26.3.jar",
+      "title": "Punchy Moves",
+      "required": false,
+      "recommended": false,
+      "digest": "9c971fc3b161942d4d9963dcece642306b83864637b843d8a4c3704cd4779acf",
+      "requires": [],
+      "description": "Анимации персонажа от третьего лица, движения и выражения лица.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "puzzleslib",
+      "file": "puzzleslib-v26.3.19-mc26.3.x+neoforge.jar",
+      "title": "Puzzles Lib",
+      "required": false,
+      "recommended": false,
+      "digest": "cb1925507a7f5d3b6620f96ef8f239acae4c46dddf29d62b24488afd36c33903",
+      "requires": [],
+      "description": "Библиотека для модов Fuzs.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "pyrotechnic_elytra",
+      "file": "pyrotechnic-elytra-neoforge-26.3-1.0.1.jar",
+      "title": "Pyrotechnic Elytra",
+      "required": false,
+      "recommended": false,
+      "digest": "46cd6cdad4eff0921bb3c1e6907c428e3905d55ce31a869d0ca829c57fee8cbf",
+      "requires": [
+        "cobweb"
+      ],
+      "description": "Декоративные эффекты полёта на элитрах.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "resourcify",
+      "file": "Resourcify (26.3-neoforge)-1.8.8.jar",
+      "title": "Resourcify",
+      "required": false,
+      "recommended": false,
+      "digest": "f3ccedb733b0722ef2d646c0ffabe205df5cdd92e1653843a8e4cc4a89b1c951",
+      "requires": [
+        "kotlinforforge"
+      ],
+      "description": "Поиск и установка ресурспаков и шейдеров из игрового меню.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "rprenames",
+      "file": "RPRenames-0.13.1+26.3-need.jar",
+      "title": "RP Renames",
+      "required": true,
+      "recommended": false,
+      "digest": "0fa475e2b368def4009e33d2aa052744964118837462357f0abd2a8fe7653cd9",
+      "requires": [],
+      "description": "Каталог переименований предметов из ресурспаков в интерфейсе наковальни.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "effects26_3",
+      "file": "Screen Weather  Biome Effects26.3.jar",
+      "title": "effects26_3",
+      "required": false,
+      "recommended": false,
+      "digest": "aec341461dabedce13e34259671122867054d27f05c5430d403621176f7da0d4",
+      "requires": [],
+      "description": "Экранные эффекты погоды и биомов.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "searchables",
+      "file": "Searchables-neoforge-26.3-1.0.3-mb.jar",
+      "title": "Searchables",
+      "required": false,
+      "recommended": true,
+      "digest": "9f55011abba7b440ad6ead41093ce1a91f62a90225abccabd6262eba1645844d",
+      "requires": [],
+      "description": "Библиотека для Controlling.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "shatterlib",
+      "file": "shatterlib-neoforge-0.7.0-beta.6+26.3.jar",
+      "title": "ShatterLib",
+      "required": false,
+      "recommended": false,
+      "digest": "2e93d4699cb87770aef737180f218fed725d9803395eb5f2b298b933a9068039",
+      "requires": [],
+      "description": "Библиотека для ImmersiveUI.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "shouldersurfing",
+      "file": "ShoulderSurfing-NeoForge-26.3-5.4.0.jar",
+      "title": "Shoulder Surfing Reloaded",
+      "required": false,
+      "recommended": false,
+      "digest": "c29d2a1675c6f3fea60271d3e571e93a2beec7088c0f799c34a484d2efbb5874",
+      "requires": [],
+      "description": "Настраиваемая камера из-за плеча.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "shulkerboxtooltip",
+      "file": "shulkerboxtooltip-neoforge-5.4.3+26.3-mb.jar",
+      "title": "ShulkerBoxTooltip",
+      "required": false,
+      "recommended": true,
+      "digest": "cf75b02c9ba75e928f77e812c55cde147b7493b8a36bac1177a7bd4e7cbd05f0",
+      "requires": [],
+      "description": "Просмотр содержимого шалкера в подсказке.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "skinlayers3d",
+      "file": "skinlayers3d-neoforge-1.12.0-mc26.3.jar",
+      "title": "3d-Skin-Layers",
+      "required": false,
+      "recommended": false,
+      "digest": "7ac0342024a6f55ba92651d081dad6c65b808045b50b0ca570ec96362a4fc968",
+      "requires": [],
+      "description": "Объёмный внешний слой скина.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "smoothgui",
+      "file": "smoothgui-neoforge-2.1.1+mc26.3.jar",
+      "title": "SmoothGui",
+      "required": false,
+      "recommended": false,
+      "digest": "1c73c0ad81aaf74de923051060cdbdfb67d5e2aa550474ed2149f84c89a79cab",
+      "requires": [],
+      "description": "Плавные анимации открытия интерфейсов и панели предметов.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "smoothmenu",
+      "file": "smoothmenu-neoforge-26.3-1.0.0.jar",
+      "title": "Smooth Menu",
+      "required": false,
+      "recommended": false,
+      "digest": "a4d0a11a32fa9d6abc5a329b6feabb23559931fde8091930d84d2cd3dd0285e1",
+      "requires": [],
+      "description": "Снимает ограничение кадров в главном меню.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "sound_physics_remastered",
+      "file": "sound-physics-remastered-neoforge-1.5.5+26.3.jar",
+      "title": "Sound Physics Remastered",
+      "required": false,
+      "recommended": false,
+      "digest": "590c69218d369d9ec9156e5a4f71367a9e199da308f4eb20ca6db03bc413b0c7",
+      "requires": [],
+      "description": "Отражение, затухание и поглощение звуков окружением.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "sounds",
+      "file": "sounds-2.6.0+26.3-neoforge.jar",
+      "title": "Sounds",
+      "required": false,
+      "recommended": false,
+      "digest": "c1b3d9abe60eec8a175c984a20acf48d3f3d751c31bd2c4f6ef3465214824f08",
+      "requires": [
+        "yet_another_config_lib_v3",
+        "mru"
+      ],
+      "description": "Дополнительные звуки действий и интерфейса.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "spatial_gui",
+      "file": "spatial-gui-1.13.2-hotfix+26.3-neoforge.jar",
+      "title": "Spatial GUI",
+      "required": false,
+      "recommended": false,
+      "digest": "16808ebc51ade23146252482ae0df788b8b5814521078a94bb26019e0c64565e",
+      "requires": [
+        "yet_another_config_lib_v3"
+      ],
+      "description": "Отображает игровые интерфейсы объёмной плоскостью.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "subtle_effects",
+      "file": "SubtleEffects-neoforge-26.3-1.15.3.jar",
+      "title": "Subtle Effects",
+      "required": false,
+      "recommended": false,
+      "digest": "271196bb936c1239e030c957a219f84a6aaecc236ef2e44175ba966858549296",
+      "requires": [
+        "fzzy_config"
+      ],
+      "description": "Небольшие частицы и звуковые детали окружения.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "the_sound_of_walking",
+      "file": "TheSoundOfWalking-neoforge-2.0.2+mc26.3.jar",
+      "title": "The Sound of Walking",
+      "required": false,
+      "recommended": false,
+      "digest": "eb98d7cbd532979987f4bb405785d5579ebd405dec250bd4e261f1db1db78284",
+      "requires": [
+        "yet_another_config_lib_v3"
+      ],
+      "description": "Звуки шагов в зависимости от поверхности.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "tlib",
+      "file": "tlib-neoforge-1.5.0-26.3.jar",
+      "title": "TLib",
+      "required": false,
+      "recommended": false,
+      "digest": "929c1d9b88157685acb6ab1347a9a033eb24794d4e9704a04bc822636440d997",
+      "requires": [
+        "architectury"
+      ],
+      "description": "Библиотека для Effectual.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "tooltipsimproved",
+      "file": "tooltipsimproved-neoforge-0.2.0+26.3-var1-5.jar",
+      "title": "Tooltips Improved",
+      "required": false,
+      "recommended": false,
+      "digest": "85bb2e27f01428177496857185818b3698332bf5542367b96d3ae59c9e5de61f",
+      "requires": [],
+      "description": "Перенос, прокрутка и удобное размещение длинных подсказок.",
+      "group": "g1",
+      "option": "g1v5"
+    },
+    {
+      "id": "visuality",
+      "file": "visuality-3.0.0.jar",
+      "title": "visuality-forge",
+      "required": false,
+      "recommended": false,
+      "digest": "747021243a286cd53524e688f4d863131333e46c9b54ccca065ffcadb059859e",
+      "requires": [],
+      "description": "Небольшие декоративные частицы в мире.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "yet_another_config_lib_v3",
+      "file": "yet_another_config_lib_v3-3.9.12+26.3-neoforge.jar",
+      "title": "YetAnotherConfigLib",
+      "required": false,
+      "recommended": false,
+      "digest": "e84c8fc04cd53ee2553c498a091210e262506adee5a79281d5d4bcc2b62e6efd",
+      "requires": [],
+      "description": "Библиотека для Adaptive Tooltips, EnhancedTooltips, Sounds, Spatial GUI, The Sound of Walking.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "chat_extension",
+      "file": "chat_extension-0.4.7-neoforge-26.3-need.jar",
+      "title": "Chat Extension skUn",
+      "required": true,
+      "recommended": false,
+      "digest": "2a017eaf8322d6a6c2767d7724aa222c819310e948b134291b8a0c54955aacd0",
+      "requires": [],
+      "description": "Плашки сообщений рядом с игроками, индикатор набора и предпросмотр текста. Видимость плашек переключается в радиальном меню.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "defixus",
+      "file": "defixus-neoforge-1.1.0-beta.1+mc26.3-need.jar",
+      "title": "Defixus",
+      "required": true,
+      "recommended": false,
+      "digest": "b0f034101e2aff210d4332aad53f341a554dd6b871bdb7825b2f697abe49b2c5",
+      "requires": [],
+      "description": "Проверка клиентских модов и инструменты администрирования сервера. Правила проверки настраивает администратор.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "tweakerge",
+      "file": "tweakerge-0.6.1+mc26.3-mb.jar",
+      "title": "Tweakerge",
+      "required": false,
+      "recommended": true,
+      "digest": "3b33dfe10b47129fdfcd8460ed47423313655f8488de469cd2ba8c62797323ae",
+      "requires": [
+        "mafglib"
+      ],
+      "description": "Строительные и технические удобства Tweakeroo для NeoForge. Автоматизацию следует согласовать с сервером.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "mafglib",
+      "file": "mafglib-0.6.3+mc26.3-mb.jar",
+      "title": "MaFgLib",
+      "required": false,
+      "recommended": true,
+      "digest": "ea543c572fa890c3ff12a14401a590fdb7381a9b1ac404ac521e7eb6bcebf733",
+      "requires": [
+        "foxified_classtweaker"
+      ],
+      "description": "Библиотека для Tweakerge.",
+      "group": "",
+      "option": ""
+    },
+    {
       "id": "qackengine",
       "file": "qackengine-1.8-26.3-neoforge-story.73-island-need.jar",
       "title": "qackEngine Story 73",
@@ -16,6 +1180,123 @@
       "requires": []
     },
     {
+      "id": "geckolib",
+      "file": "geckolib-neoforge-26.3-5.5.7-need.jar",
+      "title": "GeckoLib 5",
+      "required": true,
+      "recommended": false,
+      "digest": "0ec0677c0e2f24fd5925aabe999dd2af2393662a26b16b00f688cf38838b08e3",
+      "requires": [],
+      "description": "Библиотека для qackEngineMod.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "kilagraph",
+      "file": "kilagraph-neoforge-26.3-26.3.1.1-need.jar",
+      "title": "KilaGraph",
+      "required": true,
+      "recommended": false,
+      "digest": "c74395b347c747019a078142eef3850f0d0f371960bacb363ebe7bc8a7df7caf",
+      "requires": [
+        "ldlib2"
+      ],
+      "description": "Библиотека для модов, использующих KilaGraph.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "ldlib2",
+      "file": "ldlib2-neoforge-26.3-26.3.2.47-need.jar",
+      "title": "LowDragLib2",
+      "required": true,
+      "recommended": false,
+      "digest": "2561e5d1af0aa52918fe899cc1318b3c0964e029f7460b0d7eeb95a9d9e99920",
+      "requires": [],
+      "description": "Библиотека для KilaGraph, Photon.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "photon",
+      "file": "photon-neoforge-26.3-26.3.2.11-need.jar",
+      "title": "Photon",
+      "required": true,
+      "recommended": false,
+      "digest": "1e8a4553bdcc464c206db50cda174dd701ca053ab36d6d9e889990ecb4fea276",
+      "requires": [
+        "ldlib2"
+      ],
+      "description": "Визуальные эффекты и частицы сюжетных сцен qackEngine.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "voicechat",
+      "file": "voicechat-neoforge-2.6.28+26.3-need.jar",
+      "title": "Simple Voice Chat",
+      "required": true,
+      "recommended": false,
+      "digest": "64dc1bcda3d76de4dd6b40bffda227510dcfad924984aeefd060edae8613cb8b",
+      "requires": [],
+      "description": "Голосовое общение с игроками поблизости. Для сервера требуется открытый UDP-порт голосового чата.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "foxified_classtweaker",
+      "file": "foxified-classtweaker-0.1.2-mb.jar",
+      "title": "FoxifiedClassTweaker",
+      "required": false,
+      "recommended": true,
+      "digest": "47c4a8cc381b5b88ab91fdfc6e15268204624b75805a3f0aff199fbfba287f5d",
+      "requires": [],
+      "description": "Библиотека для MaFgLib.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "emf_compat_core",
+      "file": "emf_compat_core-2.4.0.jar",
+      "title": "EMF Compat: Core",
+      "required": false,
+      "recommended": false,
+      "digest": "b717d23d1b31381a7682518641fb70c0e52d8f7fdff0bac4e2ab7c7eaa8e6762",
+      "requires": [
+        "entity_model_features"
+      ],
+      "description": "Библиотека для Touch'n Motion.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "touch_n_motion",
+      "file": "touch_n_motion-1.0.5.jar",
+      "title": "Touch'n Motion",
+      "required": false,
+      "recommended": false,
+      "digest": "6b14f8271b4d258bf41ed1dffd301e29b8cf132ca15c7b0bace913387ba5ccc8",
+      "requires": [
+        "entity_model_features",
+        "emf_compat_core"
+      ],
+      "description": "Движения модели и плаща; совместимость с анимациями EMF и Punchy Moves.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "variants_cit",
+      "file": "variants-cit-neoforge-5.9.0+26.3-need.jar",
+      "title": "Variants CIT (unofficial NeoForge port)",
+      "required": true,
+      "recommended": false,
+      "digest": "afa32475be1f0c2892cea85b1908cc80a25d3943f6a160779a7f987786080241",
+      "requires": [],
+      "description": "Поддержка моделей и текстур предметов по условиям и переименованиям из KSEPSP.",
+      "group": "",
+      "option": ""
+    },
+    {
       "id": "spheraskins",
       "file": "SpheraSkins-sync-fix-need.jar",
       "title": "SpheraSkins · синхронизация",
@@ -23,6 +1304,82 @@
       "required": true,
       "recommended": true,
       "requires": []
+    },
+    {
+      "id": "iris",
+      "file": "iris-neoforge-1.11.7+mc26.3-need.jar",
+      "title": "Iris",
+      "required": true,
+      "recommended": false,
+      "digest": "2260506334a17ac566ea30169ab491201208f55c1c7212bb987bc0c7c59a8d93",
+      "requires": [
+        "sodium"
+      ],
+      "description": "Поддержка шейдеров; требует Sodium.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "sodium",
+      "file": "sodium-neoforge-0.9.3-beta.1+mc26.3-need.jar",
+      "title": "Sodium",
+      "required": true,
+      "recommended": false,
+      "digest": "2d6dc7b223f93ce5c5fcedbddacdeb175c1e65484a5bc115e954465aebc8291f",
+      "requires": [],
+      "description": "Оптимизирует отрисовку мира и повышает FPS.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "voicemessages",
+      "file": "voicemessages-neoforge-1.0.14-26.3-need.jar",
+      "title": "Voice Messages",
+      "required": true,
+      "recommended": false,
+      "digest": "e31718ffa5de66d69ec0b6175010ee93281bf6173f6836380776317748aa83a8",
+      "requires": [],
+      "description": "Голосовые сообщения в игровом чате.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "zakoopt",
+      "file": "zakoopt-2.1.9+26.3-need.jar",
+      "title": "ZakoOpt",
+      "required": true,
+      "recommended": false,
+      "digest": "2dc0b51ba77519090250e06778996def08fab354e6b2e1357b609acd1cbc69b5",
+      "requires": [
+        "immediatelyfast"
+      ],
+      "description": "Дополнительная оптимизация клиента поверх Sodium и ImmediatelyFast.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "kotlinforforge",
+      "file": "kotlinforforge-6.6.0-all.jar",
+      "title": "Kotlin for Forge",
+      "required": false,
+      "recommended": false,
+      "digest": "bb39ca80ccd11e0fdf1c677b34ff6a37c1de043d4a9013d5ac67206722179167",
+      "requires": [],
+      "description": "Библиотека для Resourcify.",
+      "group": "",
+      "option": ""
+    },
+    {
+      "id": "ice_caves_backport",
+      "file": "ice_caves_backport-neoforge-0.1.11-26.3-need.jar",
+      "title": "Ice Caves Backport",
+      "required": true,
+      "recommended": false,
+      "digest": "e932dc77f44c4ae95a970125124f13e872a1eaa14bcbc287645470d7f95a712e",
+      "requires": [],
+      "description": "Ледяные пещеры, их блоки и генерация. Обязателен для карты Sphera; устанавливается игрокам и на сервер.",
+      "group": "",
+      "option": ""
     }
   ]
 }
